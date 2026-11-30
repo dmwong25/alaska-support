@@ -46,22 +46,22 @@
 
       <section id="public">
         <h2>What people can see</h2>
-        <p>When you post a sighting, your display name, photo, species, caption, observation time, and chosen public viewing area appear in the community. People who browse without signing in can see published sightings. Your sign-in email does not appear on your posts.</p>
-        <p>The app uploads a resized JPEG and strips the original photo metadata, including embedded GPS tags. A photo or caption can still reveal private details or a sensitive location. Alaska uses the selected viewing area for the post’s location. It does not track your live location for sightings.</p>
+        <p>When you post a sighting, your display name, photo, species, caption, observation time, and selected location (its label and coordinates) appear in the community. People who browse without signing in can see published sightings. Your sign-in email does not appear on your posts.</p>
+        <p>The app uploads a resized JPEG and strips the original photo metadata, including embedded GPS tags. A photo or caption can still reveal private details or a sensitive location. The app can read location metadata from the photo you select to suggest a pin. If that is unavailable, it can request your current location with your permission while you use the app. You can move the pin or choose another place before posting. Only the location you select is shared with your published post. Alaska does not track your location in the background.</p>
         <p>Blocking hides each account’s sightings from the other account while both use their signed-in accounts. Published posts can still appear when someone browses signed out.</p>
       </section>
 
       <section id="services">
         <h2>Services Alaska uses</h2>
         <ul>
-          <li><strong>Apple</strong> provides Sign in with Apple and TestFlight. Apple Maps handles map requests and the place searches you submit. Directions can open in Apple Maps.</li>
+          <li><strong>Apple</strong> provides Sign in with Apple and TestFlight. Apple Maps handles map requests, location-name lookups, and the place searches you submit. Directions can open in Apple Maps.</li>
           <li><strong>Supabase</strong> provides account authentication and hosts account records, community activity, sightings, uploaded photos, the travel catalog, and private place suggestions.</li>
-          <li><strong>OpenAI</strong> screens the resized photo, species/title, and caption you submit for harmful content before a new sighting is published. The app asks you to agree to this screening when posting. Alaska does not send your sign-in email, display name, or account credentials with the screening request. The content itself may reveal details you included.</li>
+          <li><strong>OpenAI</strong> screens the resized photo, species/title, caption, and location label you submit for harmful content before a new sighting is published. The app asks you to agree to this screening when posting. Alaska does not send your sign-in email, display name, numerical location coordinates, or account credentials with the screening request. The content itself may reveal details you included.</li>
           <li><strong>National Weather Service</strong> receives the public destination coordinates used to request a weather forecast. NOAA’s Space Weather Prediction Center provides the global aurora model downloaded by the app. These providers receive ordinary network request information, such as your IP address; the aurora download does not include your account or precise device location.</li>
           <li><strong>Gmail</strong> hosts the Alaska support inbox.</li>
         </ul>
         <p>If screening flags a submission or cannot finish, the sighting stays unpublished. You can retry an unavailable check or discard your upload. Screening checks for harmful content; it does not identify animals or verify an observation. See <a href="https://developers.openai.com/api/docs/guides/your-data" rel="noreferrer">OpenAI’s API data practices</a> for how the service handles submitted content.</p>
-        <p>To support retries, an unfinished upload can retain its photo and text as a draft on your iPhone and a private staged JPEG on Supabase. These are kept until you successfully publish, discard the upload, or delete your account. Uninstalling the app does not remove a staged server photo. Contact support if you can no longer access the draft.</p>
+        <p>To support retries, an unfinished upload can retain its photo, text, and selected location as a draft on your iPhone and a private staged JPEG on Supabase. These are kept until you successfully publish, discard the upload, or delete your account. Uninstalling the app does not remove a staged server photo. Contact support if you can no longer access the draft.</p>
         <p>The beta does not use advertising trackers. GitHub Pages hosts these support pages and receives normal website requests, including your IP address. The pages use local assets and do not add cookies or analytics. Linked sites and Apple Maps handle your activity under their own privacy practices.</p>
         <p>If you email support or send TestFlight feedback, Alaska can receive the message and anything you include, such as your email address, device details, or screenshots. We use that information to respond and investigate the issue.</p>
       </section>
