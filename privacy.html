@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Read how the Alaska iPhone beta handles accounts, sightings, trip data, and deletion." />
+  
+  <link rel="icon" href="assets/alaska-mark.png" />
+  <link rel="stylesheet" href="site.css" />
+  <title>Privacy Policy | Alaska</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html"><img src="assets/alaska-mark.png" alt="" width="36" height="36" /> Alaska</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="community.html">Community</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="document-heading">
+      <div class="reading">
+        <h1>Privacy policy</h1>
+        <p>How the Alaska iPhone beta handles your account, wildlife sightings, and saved trips.</p>
+      </div>
+    </div>
+    <div class="reading document">
+      <nav class="section-links" aria-label="On this page">
+        <a href="#account">Account and activity</a>
+        <a href="#public">Public sightings</a>
+        <a href="#services">Services</a>
+        <a href="#deletion">Deletion</a>
+      </nav>
+
+      <section id="account">
+        <h2>Account and activity</h2>
+        <p>You can browse Alaska without an account. When you use Sign in with Apple, Alaska uses your Apple sign-in credential to establish an account with Supabase. Your account record includes an identifier, your chosen display name, and the email address Apple shares, which may be an Apple private relay address. Alaska stores the sign-in session in your iPhone’s Keychain.</p>
+        <p>Alaska stores the reactions, blocks, and reports you submit to provide community features. A report includes the reporting account, the sighting, your selected reason, and when you sent it. It is visible to you and to authorized moderators for review.</p>
+        <p>Your trips and saves are stored on your iPhone. The app keeps separate trips and saves for each signed-in account on that device and does not sync them to Alaska’s servers.</p>
+      </section>
+
+      <section id="public">
+        <h2>What people can see</h2>
+        <p>When you post a sighting, your display name, photo, species, caption, observation time, and chosen public viewing area appear in the community. People who browse without signing in can see published sightings. Your sign-in email does not appear on your posts.</p>
+        <p>The app uploads a resized JPEG and strips the original photo metadata, including embedded GPS tags. A photo or caption can still reveal private details or a sensitive location. Alaska uses the selected viewing area for the post’s location. It does not track your live location for sightings.</p>
+        <p>Blocking hides each account’s sightings from the other account while both use their signed-in accounts. Published posts can still appear when someone browses signed out.</p>
+      </section>
+
+      <section id="services">
+        <h2>Services Alaska uses</h2>
+        <ul>
+          <li><strong>Apple</strong> provides Sign in with Apple and TestFlight. Apple Maps handles map requests and the place searches you submit. Directions can open in Apple Maps.</li>
+          <li><strong>Supabase</strong> provides account authentication and hosts account records, community activity, sightings, and uploaded photos.</li>
+          <li><strong>OpenAI</strong> screens the resized photo, species/title, and caption you submit for harmful content before a new sighting is published. The app asks you to agree to this screening when posting. Alaska does not send your sign-in email, display name, or account credentials with the screening request. The content itself may reveal details you included.</li>
+          <li><strong>National Weather Service</strong> receives the public destination coordinates used to request a forecast.</li>
+          <li><strong>Gmail</strong> hosts the Alaska support inbox.</li>
+        </ul>
+        <p>If screening flags a submission or cannot finish, the sighting stays unpublished. You can retry an unavailable check or discard your upload. Screening checks for harmful content; it does not identify animals or verify an observation. See <a href="https://developers.openai.com/api/docs/guides/your-data" rel="noreferrer">OpenAI’s API data practices</a> for how the service handles submitted content.</p>
+        <p>The beta does not use advertising trackers. GitHub Pages hosts these support pages and receives normal website requests, including your IP address. The pages use local assets and do not add cookies or analytics. Linked sites and Apple Maps handle your activity under their own privacy practices.</p>
+        <p>If you email support or send TestFlight feedback, Alaska can receive the message and anything you include, such as your email address, device details, or screenshots. We use that information to respond and investigate the issue.</p>
+      </section>
+
+      <section id="deletion">
+        <h2>Delete a sighting or account</h2>
+        <p>To remove your own sighting and its photo from Alaska, open the post and choose <strong>Sighting options</strong> (the three-dot menu), then <strong>Delete sighting</strong>.</p>
+        <p>To close your account, open <strong>Account</strong>, select <strong>Delete account</strong>, and follow the prompts. A completed deletion removes your Alaska account, profile, uploaded photos, and community records associated with it. The app also removes the account’s local trip data from that iPhone and tells you if local removal fails. People who copied a public sighting may still have their own copy.</p>
+        <p>If Alaska offers <strong>Delete without Apple verification</strong>, you can delete the Alaska account and then disconnect it yourself. On your iPhone, open <strong>Settings</strong>, tap your name, open <strong>Sign in with Apple</strong>, and select <strong>Alaska</strong>. Follow <a href="https://support.apple.com/102571" rel="noreferrer">Apple’s steps to stop using Sign in with Apple</a>.</p>
+        <p>If you need help accessing or deleting your account, contact support.</p>
+      </section>
+
+      <section class="document-contact" aria-labelledby="privacy-contact">
+        <h2 id="privacy-contact">Privacy questions</h2>
+        <a class="contact-link" href="mailto:alaskasightingsapp@gmail.com">Email Alaska support <span class="contact-address">alaskasightingsapp@gmail.com</span></a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-row">
+      <span>Alaska for iPhone</span>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Support</a>
+        <a href="community.html">Community</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
