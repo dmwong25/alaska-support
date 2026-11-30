@@ -40,7 +40,7 @@ a { color: var(--fjord); text-underline-offset: 0.22em; }
 a:hover { color: var(--copper); }
 a:focus-visible { outline: 3px solid var(--copper); outline-offset: 4px; }
 h1, h2, h3, p { margin: 0; }
-h1, h2 { font: 400 1.16 var(--serif); }
+h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.16; }
 h1 { font-size: clamp(2.45rem, 5vw, 4.25rem); letter-spacing: -0.025em; }
 h2 { font-size: clamp(1.55rem, 3vw, 2rem); }
 h3 { font-size: 1.125rem; line-height: 1.4; }
