@@ -40,6 +40,7 @@
         <h2>Account and activity</h2>
         <p>You can browse Alaska without an account. When you use Sign in with Apple, Alaska uses your Apple sign-in credential to establish an account with Supabase. Your account record includes an identifier, your chosen display name, and the email address Apple shares, which may be an Apple private relay address. Alaska stores the sign-in session in your iPhone’s Keychain.</p>
         <p>Alaska stores the reactions, blocks, and reports you submit to provide community features. A report includes the reporting account, the sighting, your selected reason, and when you sent it. It is visible to you and to authorized moderators for review.</p>
+        <p>If you suggest a place, Alaska stores your account identifier, place name, town or area, category, source link, description, review status, and submission time. Your suggestion is private to you and authorized reviewers. Reviewed destination facts may be added to the public travel guide, without publishing your account identifier or private submission. Suggestions remain stored until your account is deleted; public guide facts can remain independently of your account.</p>
         <p>Your trips and saves are stored on your iPhone. The app keeps separate trips and saves for each signed-in account on that device and does not sync them to Alaska’s servers.</p>
       </section>
 
@@ -54,9 +55,9 @@
         <h2>Services Alaska uses</h2>
         <ul>
           <li><strong>Apple</strong> provides Sign in with Apple and TestFlight. Apple Maps handles map requests and the place searches you submit. Directions can open in Apple Maps.</li>
-          <li><strong>Supabase</strong> provides account authentication and hosts account records, community activity, sightings, and uploaded photos.</li>
+          <li><strong>Supabase</strong> provides account authentication and hosts account records, community activity, sightings, uploaded photos, the travel catalog, and private place suggestions.</li>
           <li><strong>OpenAI</strong> screens the resized photo, species/title, and caption you submit for harmful content before a new sighting is published. The app asks you to agree to this screening when posting. Alaska does not send your sign-in email, display name, or account credentials with the screening request. The content itself may reveal details you included.</li>
-          <li><strong>National Weather Service</strong> receives the public destination coordinates used to request a forecast.</li>
+          <li><strong>National Weather Service</strong> receives the public destination coordinates used to request a weather forecast. NOAA’s Space Weather Prediction Center provides the global aurora model downloaded by the app. These providers receive ordinary network request information, such as your IP address; the aurora download does not include your account or precise device location.</li>
           <li><strong>Gmail</strong> hosts the Alaska support inbox.</li>
         </ul>
         <p>If screening flags a submission or cannot finish, the sighting stays unpublished. You can retry an unavailable check or discard your upload. Screening checks for harmful content; it does not identify animals or verify an observation. See <a href="https://developers.openai.com/api/docs/guides/your-data" rel="noreferrer">OpenAI’s API data practices</a> for how the service handles submitted content.</p>
